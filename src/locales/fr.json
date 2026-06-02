@@ -1,0 +1,23 @@
+{
+  "nav": {
+    "soins": "Les Soins",
+    "voyage": "Le Voyage",
+    "rituels": "Rituels",
+    "adhesion": "Adhésion"
+  },
+  "hero": {
+    "subtitle": "Une Expérience de Bien-Être Privée",
+    "cta": "Réserver"
+  },
+  "membership": {
+    "title": "Commencez Votre Restauration",
+    "subtitle": "Sur Invitation Uniquement",
+    "description": "L'adhésion au Sanctuaire Doré est réservée à ceux qui comprennent que le véritable bien‑être n'est pas un luxe — c'est une nécessité sacrée.",
+    "namePlaceholder": "Votre nom",
+    "emailPlaceholder": "Votre adresse email",
+    "button": "Demander une Consultation",
+    "sent": "Votre demande a été reçue",
+    "sentDetail": "Notre concierge bien‑être vous contactera sous 24 heures pour organiser votre consultation privée et votre visite du sanctuaire.",
+    "limit": "Limité à 120 membres par saison"
+  }
+}
